@@ -1,6 +1,9 @@
 #!name=苹果APNs推送
 #!desc=设置完之后要开关飞行模式，断掉所有连接才会生效,如果还是不行可以尝试到设置，隧道，打开包含所有网络，apns开关
 
+[Proxy Group]
+ApplePush = fallback, PROXY, DIRECT, url=http://www.gstatic.com/generate_204, interval=60, timeout=5
+
 [Rule]
 DOMAIN,identity.apple.com,PROXY
 DOMAIN-SUFFIX,push.apple.com,PROXY
