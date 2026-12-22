@@ -4,4 +4,4 @@
 
 [General]
 dns-server = https://cloudflare-dns.com/dns-query,https://dns.google/dns-query,https://dns.alidns.com/dns-query,https://doh.pub/dns-query
-fallback-dns-server = https://dns.alidns.com/dns-query
+fallback-dns-server = system
